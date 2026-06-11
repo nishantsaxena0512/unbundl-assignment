@@ -1,0 +1,153 @@
+.footer {
+  background: linear-gradient(
+    90deg,
+    #0f1718 0%,
+    #111a1c 50%,
+    #0f1718 100%
+  );
+  padding: 90px 0;
+  color: #fff;
+}
+
+.footer_container {
+  max-width: 1650px;
+  margin: 0 auto;
+  padding: 0 130px;
+
+  display: grid;
+  grid-template-columns: 1.2fr 1.4fr 1fr 1fr;
+  gap: 80px;
+}
+
+.footer_col h3 {
+  font-family: "Instrument Sans", sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 32px;
+  letter-spacing: 0;
+  margin-bottom: 24px;
+}
+
+.footer_col ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer_col ul li {
+  font-family: "Instrument Sans", sans-serif;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 26px;
+  margin-bottom: 20px;
+  cursor: pointer;
+}
+
+.contact_item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 28px;
+  font-size: 20px;
+}
+
+.contact_item svg {
+  font-size: 30px;
+}
+
+.social_icons {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.social_icons svg {
+  font-size: 46px;
+  cursor: pointer;
+}
+
+.policy_links li {
+  margin-bottom: 34px !important;
+  font-size: 20px !important;
+}
+
+.footer_col ul li:hover,
+.social_icons svg:hover {
+  opacity: 0.8;
+}
+
+/* Tablet */
+
+@media (max-width: 1200px) {
+  .footer_container {
+    grid-template-columns: repeat(2, 1fr);
+    padding: 0 40px;
+    gap: 60px;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+  .footer {
+    padding: 50px 0;
+  }
+
+  .footer_container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding: 0 20px;
+    gap: 30px 20px;
+  }
+
+  .footer_col h3 {
+    font-size: 16px;
+    line-height: 22px;
+    margin-bottom: 16px;
+  }
+
+  .footer_col ul li {
+    font-size: 14px;
+    line-height: 20px;
+    margin-bottom: 10px;
+  }
+
+  .contact_item {
+    font-size: 14px;
+    gap: 10px;
+    margin-bottom: 12px;
+  }
+
+  .contact_item svg {
+    font-size: 18px;
+  }
+
+  .social_icons {
+    justify-content: center;
+    gap: 20px;
+  }
+
+  .social_icons svg {
+    font-size: 30px;
+  }
+
+  .policy_links li {
+    margin-bottom: 10px !important;
+    font-size: 14px !important;
+  }
+
+  /* Follow Us full width center */
+  .footer_col:nth-child(3) {
+    grid-column: 1 / -1;
+    text-align: center;
+    border-top: 1px solid #2F3737;
+    border-bottom: 1px solid #2F3737;
+    padding: 14px;
+  }
+
+  /* Privacy Policy full width center */
+  .footer_col:nth-child(4) {
+    grid-column: 1 / -1;
+    text-align: center;
+  }
+}

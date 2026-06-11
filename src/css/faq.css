@@ -1,0 +1,133 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap');
+
+body {
+  font-family: 'Poppins', sans-serif;
+}
+
+.result_heading {
+  text-align: center;
+  padding: 30px 15px;
+}
+
+.result_heading h2 {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 800;
+  font-size: 40px;
+  line-height: 130%;
+  margin-bottom: 30px;
+  color: #000;
+}
+.result_heading h2 span {
+    color: #8F62D4;
+
+}
+.accordion-wrapper {
+  width: 100%;
+  max-width: 100%;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding-top: 32px;
+  padding-right: 16px;
+  padding-bottom: 32px;
+  padding-left: 16px;
+  opacity: 1;
+}
+.accordion-item {
+  border-bottom: 1px solid #ddd !important;
+  padding: 10px 0;
+}
+.accordion-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+}
+.accordion-header h4 {
+    margin: 0;
+    font-family: 'Instrument Sans', sans-serif;
+    font-weight: 700;
+    font-size: 22px;
+    line-height: 32px;
+    letter-spacing: 0%;
+}
+
+.icon {
+  font-size: 32px;
+  font-weight: bold;
+}
+
+.accordion-body {
+  max-height: 0;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+
+.accordion-body p {
+  margin: 10px 0 0;
+  font-size: 1.25rem;
+  color: #555;
+  line-height: 1.6;
+  text-align: left;
+}
+
+.accordion-body.show {
+  max-height: 200px;
+}
+
+@media (max-width: 768px) {
+  .result_heading h2 {
+    font-size: 28px;
+  }
+
+  .slider-item {
+    flex: 0 0 280px;
+  }
+
+  .card {
+    height: auto;
+    min-height: 274px;
+  }
+
+  .card_img_area img {
+    width: 120px;
+    height: 120px;
+  }
+}
+
+@media (max-width: 480px) {
+  .result_heading {
+    padding: 20px 10px;
+  }
+
+  .result_heading h2 {
+    font-size: 22px;
+  }
+
+  .slider-item {
+    flex: 0 0 260px;
+  }
+  .accordion-wrapper {
+    gap: 12px;
+     padding-top: 2px;
+  }
+  .accordion-header h4{
+    font-family: 'Instrument Sans', sans-serif;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 22px;
+    letter-spacing: 0;
+    text-align: left;
+  }
+  .accordion-body p {
+    font-family: 'Instrument Sans', sans-serif;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+    text-align: left;
+    }
+}
