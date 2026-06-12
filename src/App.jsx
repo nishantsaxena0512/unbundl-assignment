@@ -4,9 +4,10 @@ import viteLogo from './assets/vite.svg'
 import './App.css'
 
 import Header from "./components/Header";
+import Hero from "./components/Hero";
 import Results from "./components/Results";
 import HappySmilers from "./components/HappySmilers"
-import FAQ from "./components/FAQ";
+import Faq from "./components/Faq";
 import Footer from "./components/Footer";
 
 function App() {
@@ -15,9 +16,10 @@ function App() {
   return (
     <>
       <Header />
+       <Hero />
       <Results />
       <HappySmilers />
-      <FAQ />
+      <Faq />
       <Footer />
     </>
   )
